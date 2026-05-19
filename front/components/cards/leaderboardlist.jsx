@@ -48,7 +48,7 @@ async function fetchImg(id) {
 useEffect(() => {
   async function fetchUserData(id) {
     try {
-      const statsData = await api.get<{ stats: { wins: number } }>(`/api/users/${id}/stats`);
+      const statsData = await api.get(`/api/users/${id}/stats`);
       if (!statsData) return;
       return(statsData.stats);
     } catch (error) {
